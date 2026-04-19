@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\player\custom_player\rabidgames\dark_bom\Commando_Body_HW_D"
+        "$bumpmap"     "models\player\custom_player\rabidgames\dark_bom\Commando_Body_HW_N"
+	"$nocull" 1
+}

@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\player\custom_player\rabidgames\dark_bom\GrenadeDeco_D"
+        "$bumpmap"     "models\player\custom_player\rabidgames\dark_bom\GrenadeDeco_N"
+	"$nocull" 1
+}
